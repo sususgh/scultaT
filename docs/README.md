@@ -60,6 +60,10 @@ These root files are packaged inside the `sculta` npm tarball and tuned for codi
 - [`llms.txt`](../llms.txt): Self-contained machine-readable language cheat sheet and repository index.
 - [`grammar/sculta_pipe.gbnf`](../grammar/sculta_pipe.gbnf): Formal GBNF grammar for constrained local-LLM decoding.
 
+## SuSu AI integration
+
+- [SuSu AI Integration Foundation](SUSU_AI_INTEGRATION_FOUNDATION.md): Proposed adapter architecture, validation gates, security requirements, and phased implementation plan for connecting local/OpenAI-compatible models to Sculta and the Model-Training-Self-Learning project.
+
 ## Contributor docs and blueprints
 
 - [`CONTRIBUTING.md`](../CONTRIBUTING.md): Hard budgets for binary size, MCP tokens, strict manifoldness, and opt-in crates.

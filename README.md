@@ -65,6 +65,12 @@ EOF
 
 ---
 
+## DSH BigFish Integration
+
+Use this repository as BigFish's standalone parametric geometry backend when Blender or a separate AI modeling application is unavailable. See the [DSH BigFish integration guide](docs/dsh-bigfish-integration.md) and the [BigFish Skill repository](https://github.com/sususgh/bigfish-sculta-skill).
+
+---
+
 ## For AI Agents
 
 Sculta is designed for drop-in agent use via **MCP**, **CLI**, **Agent Skills**, or **GBNF constrained decoding**:
